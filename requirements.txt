@@ -1,0 +1,19 @@
+# Aucune dépendance externe requise
+# Le projet utilise uniquement la bibliothèque standard Python 3.7+
+
+# Modules utilisés (tous inclus dans Python standard) :
+# - socket : Communication réseau
+# - json : Sérialisation des messages
+# - threading : Gestion multi-thread
+# - time : Temporisation
+# - datetime : Gestion des dates
+# - random : Génération aléatoire (prix dynamiques)
+
+# Pour les tests (optionnel) :
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+
+# Pour la visualisation future (optionnel) :
+# matplotlib>=3.5.0
+# numpy>=1.21.0
+# pandas>=1.3.0
